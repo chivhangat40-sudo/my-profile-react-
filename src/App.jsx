@@ -36,7 +36,6 @@ function App() {
     <>
       {isLoading && <Loader />}
       <div className="w-full bg-[#0a0a0f] text-white">
-        {}
         <Header onLoginClick={() => setShowLogin(true)} onDemoSignClick={() => setShowSignDemo(true)} />
         <HeroGeometric
           badge="Creative Designer"
@@ -53,11 +52,21 @@ function App() {
         <Testimonials />
         <Contact />
         <Footer />
-          {}
-          {showLogin && (
-            <div
-              className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50"
-              onClick={() => setShowLogin(false)}
+        {/* Ludo Game Demo Link */}
+        <div className="flex justify-center my-8">
+          <a
+            href="https://trevourtchivhanga.sigmasystems.co.zw/projects/ludo-game-javascript/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center h-12 px-6 rounded-full bg-gradient-to-r from-indigo-600 to-cyan-500 text-white font-semibold shadow-lg hover:scale-105 transition-transform text-lg"
+          >
+            Play Ludo Game Demo
+          </a>
+        </div>
+        {showLogin && (
+          <div
+            className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50"
+            onClick={() => setShowLogin(false)}
             >
               <div
                 className="relative"
@@ -75,6 +84,24 @@ function App() {
             </div>
           )}
           {}
+        {showSignDemo && (
+          <div
+            >
+              <div
+                className="relative"
+                onClick={(e) => e.stopPropagation()}
+              >
+                <button
+                  onClick={() => setShowLogin(false)}
+                  className="absolute -top-10 right-0 text-white hover:text-red-400 transition text-2xl font-bold hover:scale-110"
+                  title="Close"
+                >
+                  ✕
+                </button>
+                <Login />
+              </div>
+            </div>
+        )}
         {showSignDemo && (
           <div
             className="fixed inset-0 bg-black/50 backdrop-blur-sm flex items-center justify-center z-50"
@@ -95,10 +122,10 @@ function App() {
             </div>
           </div>
         )}
-        {}
         <AssistantPopup />
       </div>
     </>
   )
 }
-export default App
+
+export default App;

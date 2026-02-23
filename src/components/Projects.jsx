@@ -10,7 +10,7 @@ export default function Projects() {
       image: 'https://i.pinimg.com/736x/7f/47/6f/7f476f7d3d4a6984f98d0fc5780c99bb.jpg',
       tech: ['React', 'Canvas', 'WebSocket'],
       github: 'https://github.com/chivhangat40-sudo/ludo-game',
-      cpanel: 'https://trevourtchivhanga.sigmasystems.co.zw/projects/ludo-game-javascript/',
+      demo: 'https://trevourtchivhanga.sigmasystems.co.zw/projects/ludo-game-javascript/',
     },
     {
       id: 2,
@@ -55,7 +55,7 @@ export default function Projects() {
       image: 'https://i.pinimg.com/736x/dd/2f/f7/dd2ff711ce0ecf70e5170f5de81cf816.jpg',
       tech: ['React', 'TypeScript'],
       github: 'https://github.com/chivhangat40-sudo/ludo-react-game',
-      cpanel: 'https://ludogame-react.netlify.app/',
+      demo: 'https://trevourtchivhanga.sigmasystems.co.zw/projects/ludo-game-javascript/',
     },
     {
       id: 7,
@@ -64,7 +64,8 @@ export default function Projects() {
       image: 'https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80&auto=format&fit=crop',
       tech: ['React', 'Tailwind CSS'],
       github: 'https://github.com/chivhangat40-sudo/react-web-application',
-      cpanel: 'https://website-react-app1.netlify.app/',
+      cpanel: 'https://trevourtchivhanga.sigmasystems.co.zw/projects/react-web-application/',
+      netlify: 'https://website-react-app1.netlify.app/',
     },
     {
       id: 8,
@@ -136,7 +137,8 @@ export default function Projects() {
       image: 'https://images.unsplash.com/photo-1460925895917-adf4e565db91?w=800&q=80&auto=format&fit=crop',
       tech: ['React', 'Node.js', 'MongoDB', 'Stripe'],
       github: 'https://github.com/chivhangat40-sudo/ecommerce-project',
-      cpanel: 'https://e-commerce-project-react12.netlify.app/',
+      cpanel: 'https://trevourtchivhanga.sigmasystems.co.zw/projects/ecommerce-project/',
+      netlify: 'https://e-commerce-project-react12.netlify.app/',
     },
     {
       id: 16,
@@ -145,7 +147,8 @@ export default function Projects() {
       image: 'https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800&q=80&auto=format&fit=crop',
       tech: ['React', 'Markdown', 'Vite', 'Tailwind CSS'],
       github: 'https://github.com/chivhangat40-sudo/my-markdown-blog',
-      cpanel: 'https://my-markdown-bog.netlify.app/',
+      cpanel: 'https://trevourtchivhanga.sigmasystems.co.zw/projects/my-markdown-project/',
+      netlify: 'https://my-markdown-bog.netlify.app/',
     },
     {
       id: 17,
@@ -153,8 +156,9 @@ export default function Projects() {
       description: 'RESTful Blog API with a React frontend for seamless content management.',
       image: 'https://images.unsplash.com/photo-1465101046530-73398c7f28ca?w=800&q=80&auto=format&fit=crop',
       tech: ['React', 'Express', 'MongoDB', 'REST API'],
-      github: 'https://github.com/chivhangat40-sudo/blog-api-react',
-      cpanel: 'https://blog-api-react-demo.netlify.app/',
+      github: 'https://github.com/chivhangat40-sudo/my-blog-API-react-',
+      cpanel: 'https://trevourtchivhanga.sigmasystems.co.zw/projects/blog-api/',
+      netlify: 'https://my-blog-api-react.netlify.app/',
     },
     {
       id: 18,
@@ -163,7 +167,8 @@ export default function Projects() {
       image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop',
       tech: ['React', 'Framer Motion', 'Tailwind CSS'],
       github: 'https://github.com/chivhangat40-sudo/my-profile-react-',
-      cpanel: 'https://personal-profile-website.netlify.app/',
+      cpanel: 'https://trevourtchivhanga.sigmasystems.co.zw/projects/personal-profile-website/',
+      netlify: 'https://personal-profile-website.netlify.app/',
     },
   ]
   return (

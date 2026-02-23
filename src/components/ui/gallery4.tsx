@@ -18,6 +18,7 @@ interface Project {
   link?: string
   github?: string
   cpanel?: string
+  netlify?: string
   other?: { name: string; github?: string; cpanel?: string }[]
   video?: string
 }
@@ -222,9 +223,9 @@ const Gallery4 = ({ projects = defaultProjects }: Gallery4Props) => {
                             View Code
                           </a>
                         ) : null}
-                        {project.cpanel && (
+                        {(project.demo || project.netlify || project.cpanel) && (
                           <motion.a
-                            href={project.cpanel}
+                            href={project.demo || project.netlify || project.cpanel}
                             target="_blank"
                             rel="noopener noreferrer"
                             className="inline-flex items-center gap-2 text-sm font-semibold text-white/90 bg-slate-900/50 px-3 py-1 rounded-md border border-white/5 hover:bg-violet-600 hover:text-white transition-colors"
