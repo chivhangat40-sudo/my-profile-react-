@@ -1,0 +1,1 @@
+import SkillsCards from './ui/skills-cards'export default function Skills() {  return (    <section id="skills">      <SkillsCards />    </section>  )}

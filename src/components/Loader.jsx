@@ -1,0 +1,1 @@
+import "../styles/loader.css";export default function Loader() {  return (    <div className="loader-overlay">      <div className="spinner-container">        <div className="spinner"></div>        <div className="spinner1"></div>      </div>      <p className="loader-text">Loading...</p>    </div>  );}

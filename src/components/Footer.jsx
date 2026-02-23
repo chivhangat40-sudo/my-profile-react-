@@ -1,0 +1,1 @@
+import React from 'react'export default function Footer(){  return (    <footer className="py-8">      <div className="container mx-auto text-center text-white/60">        © {new Date().getFullYear()} Trevour T. Chivhanga — Built with ❤️      </div>    </footer>  )}

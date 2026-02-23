@@ -1,0 +1,1 @@
+import * as React from "react";import AiAssistat from "@/components/ui/ai-assistat";export default function DemoAiAssistatBasic() {  return (    <div className="p-6">      <AiAssistat />    </div>  );}export { DemoAiAssistatBasic };
