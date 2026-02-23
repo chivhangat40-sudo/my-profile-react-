@@ -131,21 +131,21 @@ export default function Projects() {
     },
     {
       id: 15,
-      title: 'ECommerce Website-React',
+      title: 'ECommerce Project',
       description: 'Full-featured e-commerce platform with shopping cart, product catalog, and payment integration.',
       image: 'https://images.unsplash.com/photo-1460925895917-adf4e565db91?w=800&q=80&auto=format&fit=crop',
       tech: ['React', 'Node.js', 'MongoDB', 'Stripe'],
-      github: 'https://github.com/chivhangat40-sudo/ecommerce-website-react',
-      cpanel: 'https://ecommerce-react-platform.netlify.app/',
+      github: 'https://github.com/chivhangat40-sudo/ecommerce-project',
+      cpanel: 'https://e-commerce-project-react12.netlify.app/',
     },
     {
       id: 16,
-      title: 'Markdown Blog',
+      title: 'My Markdown Project',
       description: 'A fast, modern markdown-powered blog platform with live preview and easy publishing.',
       image: 'https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?w=800&q=80&auto=format&fit=crop',
       tech: ['React', 'Markdown', 'Vite', 'Tailwind CSS'],
-      github: 'https://github.com/chivhangat40-sudo/markdown-blog',
-      cpanel: 'https://markdown-blog-demo.netlify.app/',
+      github: 'https://github.com/chivhangat40-sudo/my-markdown-blog',
+      cpanel: 'https://my-markdown-bog.netlify.app/',
     },
     {
       id: 17,
@@ -158,12 +158,12 @@ export default function Projects() {
     },
     {
       id: 18,
-      title: 'My Profile (React)',
+      title: 'React Profile',
       description: 'Personal profile site built with React, featuring projects, skills, and contact info.',
       image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=800&q=80&auto=format&fit=crop',
       tech: ['React', 'Framer Motion', 'Tailwind CSS'],
-      github: 'https://github.com/chivhangat40-sudo/my-profile-react',
-      cpanel: 'https://my-profile-react-demo.netlify.app/',
+      github: 'https://github.com/chivhangat40-sudo/my-profile-react-',
+      cpanel: 'https://personal-profile-website.netlify.app/',
     },
   ]
   return (
